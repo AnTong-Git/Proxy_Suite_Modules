@@ -26,3 +26,9 @@ http:
       headers:
         Content-Type: 'application/json'
       text: '{}'
+    # 广告展位展示
+    - match: '^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.show\.cn(?:/[^?#]*)?(?:\?[^#]*)?$'
+      status-code: 200
+      headers:
+        Content-Type: 'application/json'
+      text: '{}'
