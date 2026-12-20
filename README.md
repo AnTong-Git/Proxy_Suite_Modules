@@ -6,7 +6,7 @@ Proxy Suite 自维护 App 去广告远程模块仓库，托管无第三方作者
 
 | App | 说明 | MitM 域名 | Stash 一键安装 | Surge | Stash | Shadowrocket |
 | --- | --- | --- | --- | --- | --- | --- |
-| 菜鸟 | 拦截菜鸟新版广告专用主机 netflow-mtop.cainiao.com 的开屏与展位广告接口；不触碰查包裹、账号与物流查询主机。 | `netflow-mtop.cainiao.com` | [一键安装](https://link.stash.ws/install-override/raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/stash/Cainiao.stoverride) | [Cainiao.sgmodule](surge/Cainiao.sgmodule) | [Cainiao.stoverride](stash/Cainiao.stoverride) | [Cainiao.srmodule](shadowrocket/Cainiao.srmodule) |
+| <img src="icons/Cainiao.png" width="24" alt="菜鸟"> 菜鸟 | 拦截菜鸟新版广告专用主机 netflow-mtop.cainiao.com 的开屏与展位广告接口；不触碰查包裹、账号与物流查询主机。 | `netflow-mtop.cainiao.com` | [一键安装](https://link.stash.ws/install-override/raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/stash/Cainiao.stoverride) | [Cainiao.sgmodule](surge/Cainiao.sgmodule) | [Cainiao.stoverride](stash/Cainiao.stoverride) | [Cainiao.srmodule](shadowrocket/Cainiao.srmodule) |
 | <img src="icons/Dingdong.png" width="24" alt="叮咚买菜"> 叮咚买菜 | 拦截叮咚买菜开屏、开屏预加载与首页弹窗广告；保留绿卡会员与正常购物接口。 | `maicai.api.ddxq.mobi` | [一键安装](https://link.stash.ws/install-override/raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/stash/Dingdong.stoverride) | [Dingdong.sgmodule](surge/Dingdong.sgmodule) | [Dingdong.stoverride](stash/Dingdong.stoverride) | [Dingdong.srmodule](shadowrocket/Dingdong.srmodule) |
 | <img src="icons/McDonalds.png" width="24" alt="麦当劳"> 麦当劳 | 拦截麦当劳开屏排期（返回空日程 data.list=[]）与首页活动弹窗广告；保留点餐、会员与正常业务接口。 | `api.mcd.cn` | [一键安装](https://link.stash.ws/install-override/raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/stash/McDonalds.stoverride) | [McDonalds.sgmodule](surge/McDonalds.sgmodule) | [McDonalds.stoverride](stash/McDonalds.stoverride) | [McDonalds.srmodule](shadowrocket/McDonalds.srmodule) |
 
@@ -19,6 +19,7 @@ Proxy Suite 自维护 App 去广告远程模块仓库，托管无第三方作者
 - Surge 原始链接：`https://raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/surge/Cainiao.sgmodule`
 - Surge URL Scheme 唤起（复制到 Safari 地址栏或 iOS 备忘录点击）：`surge:///install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FAnTong-Git%2FProxy_Suite_Modules%2Fmain%2Fsurge%2FCainiao.sgmodule`
 - Shadowrocket 原始链接：`https://raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/shadowrocket/Cainiao.srmodule`
+- 图标文件：[Cainiao.png](icons/Cainiao.png)（`https://fastly.jsdelivr.net/gh/AnTong-Git/Proxy_Suite_Modules@main/icons/Cainiao.png`）
 
 ### 🥬 叮咚买菜
 

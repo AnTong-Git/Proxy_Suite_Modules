@@ -1,6 +1,7 @@
 #!name=📦 菜鸟
 #!desc=拦截菜鸟新版广告专用主机 netflow-mtop.cainiao.com 的开屏与展位广告接口；不触碰查包裹、账号与物流查询主机。
 #!category=Proxy Suite
+#!icon=https://fastly.jsdelivr.net/gh/AnTong-Git/Proxy_Suite_Modules@main/icons/Cainiao.png
 #!homepage=https://github.com/AnTong-Git/Proxy_Suite_Modules
 #!raw-url=https://raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/shadowrocket/Cainiao.srmodule
 
