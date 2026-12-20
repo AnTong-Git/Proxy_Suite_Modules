@@ -1,0 +1,16 @@
+#!name=📦 菜鸟
+#!desc=拦截菜鸟新版广告专用主机 netflow-mtop.cainiao.com 的开屏与展位广告接口；不触碰查包裹、账号与物流查询主机。
+#!category=Proxy Suite
+#!homepage=https://github.com/AnTong-Git/Proxy_Suite_Modules
+#!raw-url=https://raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/surge/Cainiao.sgmodule
+
+[Map Local]
+# 开屏与展位控制
+^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.mshow\.cn(?:/[^?#]*)?(?:\?[^#]*)?$ data-type=base64 data="e30=" status-code=200 header="Content-Type:application/json"
+# 开屏与广告索引
+^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.index\.cn(?:/[^?#]*)?(?:\?[^#]*)?$ data-type=base64 data="e30=" status-code=200 header="Content-Type:application/json"
+# 批量广告展示
+^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.batch\.show\.v2\.cn(?:/[^?#]*)?(?:\?[^#]*)?$ data-type=base64 data="e30=" status-code=200 header="Content-Type:application/json"
+
+[MITM]
+hostname = %APPEND% netflow-mtop.cainiao.com

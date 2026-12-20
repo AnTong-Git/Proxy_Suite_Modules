@@ -1,0 +1,28 @@
+name: '📦 菜鸟'
+desc: '拦截菜鸟新版广告专用主机 netflow-mtop.cainiao.com 的开屏与展位广告接口；不触碰查包裹、账号与物流查询主机。'
+category: 'Proxy Suite'
+homepage: https://github.com/AnTong-Git/Proxy_Suite_Modules
+raw-url: https://raw.githubusercontent.com/AnTong-Git/Proxy_Suite_Modules/main/stash/Cainiao.stoverride
+
+http:
+  mitm:
+    - 'netflow-mtop.cainiao.com'
+  mock:
+    # 开屏与展位控制
+    - match: '^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.mshow\.cn(?:/[^?#]*)?(?:\?[^#]*)?$'
+      status-code: 200
+      headers:
+        Content-Type: 'application/json'
+      text: '{}'
+    # 开屏与广告索引
+    - match: '^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.index\.cn(?:/[^?#]*)?(?:\?[^#]*)?$'
+      status-code: 200
+      headers:
+        Content-Type: 'application/json'
+      text: '{}'
+    # 批量广告展示
+    - match: '^https://netflow-mtop\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.batch\.show\.v2\.cn(?:/[^?#]*)?(?:\?[^#]*)?$'
+      status-code: 200
+      headers:
+        Content-Type: 'application/json'
+      text: '{}'
